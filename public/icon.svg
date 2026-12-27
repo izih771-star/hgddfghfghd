@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#192a46" />
+      <stop offset="100%" stop-color="#080e18" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2d68d" />
+      <stop offset="50%" stop-color="#d4af5f" />
+      <stop offset="100%" stop-color="#9c752b" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="196" fill="none" stroke="url(#gold)" stroke-width="10" opacity="0.9" />
+  <circle cx="256" cy="256" r="172" fill="none" stroke="url(#gold)" stroke-width="2.5" opacity="0.45" />
+  <path d="M256 112 L348 152 V252 C348 318 308 366 256 394 C204 366 164 318 164 252 V152 Z" fill="#0d182b" stroke="url(#gold)" stroke-width="10" stroke-linejoin="round" />
+  <path d="M256 164 L274 214 L326 216 L285 248 L299 298 L256 268 L213 298 L227 248 L186 216 L238 214 Z" fill="url(#gold)" />
+  <path d="M188 334 H324" stroke="url(#gold)" stroke-width="6" stroke-linecap="round" opacity="0.8" />
+  <text x="256" y="438" text-anchor="middle" font-family="Georgia, serif" font-size="38" font-weight="700" fill="#e9c97e" letter-spacing="6">№1</text>
+</svg>

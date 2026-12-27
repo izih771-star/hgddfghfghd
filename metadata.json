@@ -1,0 +1,6 @@
+{
+  "name": "Президент №1",
+  "description": "Симулятор президента от первого лица: личная охрана, кортеж и вождение, самолёт Борт №1 с капитаном и стюардами, переговоры и управление страной.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

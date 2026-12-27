@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --color-obsidian: #0b1320;
+  --color-surface: rgba(12, 20, 34, 0.9);
+  --color-gold: #d4af5f;
+  --color-gold-bright: #e9c97e;
+  --color-ivory: #f4efe4;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--color-obsidian);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+  overscroll-behavior: none;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbar for modal drawers */
+.pres-scroll {
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
+}
+.pres-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.pres-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+.pres-scroll::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 95, 0.35);
+  border-radius: 3px;
+}
+
+/* Focus ring accessibility */
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--color-gold-bright);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
